@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+}
+
+input {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
